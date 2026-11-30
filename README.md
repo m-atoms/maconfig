@@ -1,0 +1,57 @@
+# maconfig
+
+A keyboard-first Mac setup for people who like Windows-style snapping, window switching, and quitting an app when its last window closes. Use this page to look up a shortcut, set up a new Mac, or record what you learn.
+
+## Shortcut reference
+
+⌘ Command · ⌥ Option · ⌃ Control · ⇧ Shift
+
+| I want to… | Press | What handles it |
+| --- | --- | --- |
+| Open the launcher | ⌥ Space | Raycast |
+| Type a ChatGPT prompt from any app | ⌘ J | ChatGPT floating controls |
+| Open clipboard history | ⌥ V | Raycast |
+| Capture a region and save it to `~/Pictures/Screenshots` | ⌥ ⇧ S | Shottr |
+| Switch to a specific window, including a minimized one | ⌘ Tab | AltTab |
+| Snap left / right | ⌃ ⌥ ← / → | Raycast |
+| Maximize / restore the previous size | ⌃ ⌥ ↑ / ↓ | Raycast |
+| Enter or leave full screen on its own desktop | ⌃ ⌘ F | macOS, in supported apps |
+| Toggle Dock auto-hide | ⌥ ⌘ D | macOS |
+| Close a tab or window / quit the whole app | ⌘ W / ⌘ Q | Active app |
+| Minimize this window / hide the whole app | ⌘ M / ⌘ H | macOS |
+
+### Editing text
+
+Keep Command + Arrow available for writing. Adding Shift to any movement below selects the text you cross.
+
+| Distance | Keys |
+| --- | --- |
+| One character | ← / → |
+| One word | ⌥ ← / → |
+| Start / end of line (Windows Home / End) | ⌘ ← / → |
+| Start / end of document (Windows Ctrl + Home / End) | ⌘ ↑ / ↓ |
+
+Option + Delete removes the preceding word. Fn + Delete deletes forward. The modifier convention in this setup is Command for app commands, Option for tools and word movement, and Control + Option for arranging windows. In Terminal, Control + C interrupts a running command and Command + C copies selected text. [Apple keyboard reference](https://support.apple.com/en-us/102650)
+
+## Set up a Mac
+
+1. **Reclaim the bottom edge.** In System Settings → Desktop & Dock, enable **Automatically hide and show the Dock** and disable **Tiled windows have margins**. Use maximize for everyday work. Full screen moves the app to its own Space.
+2. **Give ChatGPT its own shortcut.** In Settings → Pets, choose the controls-only appearance. In Settings → Keyboard shortcuts, bind **Show pet** to **⌘J**. This opens the floating prompt and focuses the text field. Keep ChatGPT running. The global binding can take precedence over Finder’s Show View Options and Codex’s Toggle bottom panel. [ChatGPT floating controls](https://learn.chatgpt.com/docs/pets)
+3. **Set up Raycast.** Assign **⌥Space** to the launcher. Under Settings → Extensions, assign **⌥V** to Clipboard History. Under Window Management, bind the four arrows from the table to Left Half, Right Half, Maximize, and Restore. [Window management](https://manual.raycast.com/window-management) · [Clipboard history](https://manual.raycast.com/clipboard-history)
+4. **Switch between windows.** Bind **⌘Tab** in AltTab, include minimized windows, and hide apps with no open windows. Two PDFs open in Preview should appear as two choices. [AltTab](https://alt-tab.app/)
+5. **Quit when the last window closes.** Configure Swift Quit to quit apps by default. Exclude Raycast, Shottr, ChatGPT, and AltTab so their shortcuts remain available with all windows closed. Add any apps you deliberately run in the background. [Swift Quit](https://github.com/onebadidea/swiftquit)
+6. **Save region screenshots.** In Shottr, bind area capture to **⌥⇧S**, enable saving after capture, and choose `~/Pictures/Screenshots`. [Shottr](https://shottr.cc/)
+
+### Check the setup
+
+Open two PDFs in separate Preview windows. Snap one left, maximize it, then restore its previous size. Minimize it with the yellow button and select that PDF with ⌘Tab. Close one PDF and keep reading the other. Close the last one and check that Preview quits.
+
+From Finder, press ⌘J and type into the ChatGPT prompt. Dismiss it, open Raycast with ⌥Space, copy a fresh word, and look for it with ⌥V. Capture a region with ⌥⇧S and check the destination folder.
+
+## Field notes
+
+**2026-11-29 · macOS 26.5.1.** The initial inspection confirmed Shottr’s area-capture binding, auto-save setting, and screenshot folder. Dock auto-hide was off and tiling margins were already off. Raycast’s clipboard binding and the rest of the proposed setup still needed hands-on verification.
+
+**When a global shortcut stops working:** Open the utility and run the action from its menu or launcher. If the action works there, check the shortcut assignment and competing bindings. If simply opening the utility restores the shortcut, check Launch at Login and the Swift Quit exclusions.
+
+**Keeping this useful:** When a shortcut changes, update its row and setup step together. Add a dated field note for discoveries worth remembering: what happened, what fixed it, and how you checked it. Include the macOS or app version when behavior depends on it.
