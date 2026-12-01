@@ -56,7 +56,7 @@ From Finder, press ⌘J and type into the ChatGPT prompt. Dismiss it, open Rayca
 
 **2026-11-30 · Configuration check.** Dock auto-hide is enabled and tiled margins are off. ChatGPT’s Mini binding is saved as ⌘J. Raycast shows ⌥Space for the launcher and ⌥V for Clipboard History. Raycast Window Management is enabled with all four Control + Arrow bindings above. The four conflicting macOS shortcuts are disabled. Physical-key testing is still pending. Swift Quit 1.5 is installed. Its Accessibility permission and Preview-only setup are pending. AltTab is still a recommendation.
 
-**GMMK external keyboard.** A login agent runs a device-specific navigation remap when the matching board connects. It corrects the Home, Page Up, Page Down, End, and Delete keys to match their keycaps. The remap targets those five keys and leaves Control + Arrow available for snapping.
+**GMMK external keyboard.** A login agent runs a device-specific navigation remap when the matching board connects. It corrects the Home, Page Up, Page Down, End, and Delete keys to match their keycaps. The board also has a macOS modifier override swapping left and right Alt/Option with their respective Windows/Command keys. Control stays Control, so the same snap shortcuts apply on both keyboards.
 
 **2026-11-29 · macOS 26.5.1.** The initial inspection confirmed Shottr’s area-capture binding, auto-save setting, and screenshot folder. Dock auto-hide was off and tiling margins were already off. Raycast’s clipboard binding and the rest of the proposed setup still needed hands-on verification.
 
