@@ -12,7 +12,8 @@ A keyboard-first Mac setup for people who like Windows-style snapping, window sw
 | Type a ChatGPT prompt from any app | ⌘ J | ChatGPT floating controls |
 | Open clipboard history | ⌥ V | Raycast |
 | Capture a region and save it to `~/Pictures/Screenshots` | ⌥ ⇧ S | Shottr |
-| Switch to a specific window, including a minimized one | ⌘ Tab | AltTab |
+| Switch apps | ⌘ Tab | macOS |
+| Cycle through open windows of the current app | ⌘ + grave accent (the key above Tab on a US keyboard) | macOS |
 | Snap left / right | ⌃ ← / → | Raycast |
 | Maximize / restore the previous size | ⌃ ↑ / ↓ | Raycast |
 | Enter or leave full screen on its own desktop | ⌃ ⌘ F | macOS, in supported apps |
@@ -42,19 +43,19 @@ Control + Arrow gives each window action a two-key shortcut. Disable the four co
 1. **Reclaim the bottom edge.** In System Settings → Desktop & Dock, enable **Automatically hide and show the Dock** and disable **Tiled windows have margins**. Use maximize for everyday work. Full screen moves the app to its own Space.
 2. **Give ChatGPT its own shortcut.** Switch to **Codex** in the app’s mode picker, open Settings (⌘,), choose **Keyboard shortcuts**, search for **Mini**, and assign **⌘J** to **Show Mini**. The installed 26.1120 build uses this label for its global shortcut. Some documentation calls the command “Show pet.” If the row is missing even in Codex, see the [keybindings workaround](https://github.com/openai/codex/issues/48756). This opens the floating prompt and focuses the text field. Keep ChatGPT running. The global binding can take precedence over Finder’s Show View Options and Codex’s Toggle bottom panel. [ChatGPT floating controls](https://learn.chatgpt.com/docs/pets)
 3. **Set up Raycast.** Assign **⌥Space** to the launcher. Under Settings → Extensions, assign **⌥V** to Clipboard History. Under Window Management, bind the four arrows from the table to Left Half, Right Half, Maximize, and Restore. [Window management](https://manual.raycast.com/window-management) · [Clipboard history](https://manual.raycast.com/clipboard-history)
-4. **Switch between windows.** Bind **⌘Tab** in AltTab, include minimized windows, and hide apps with no open windows. Two PDFs open in Preview should appear as two choices. [AltTab](https://alt-tab.app/)
+4. **Switch between windows.** Use **Command + Tab** to choose the app, then **Command + grave accent** to cycle through its visible windows. Click a minimized window in the Dock to restore it.
 5. **Quit when the last window closes (optional).** Swift Quit requests Accessibility access, and its maintainer reports unwanted closures. Start in include-only mode with Preview, using two disposable PDFs to check the behavior. Add apps individually as needed. Leave background utilities off the list. The list limits automatic quitting; the Accessibility permission still applies across apps. [Swift Quit](https://github.com/onebadidea/swiftquit)
 6. **Save region screenshots.** In Shottr, bind area capture to **⌥⇧S**, enable saving after capture, and choose `~/Pictures/Screenshots`. [Shottr](https://shottr.cc/)
 
 ### Check the setup
 
-Open two PDFs in separate Preview windows. Snap one left, maximize it, then restore its previous size. Minimize it with the yellow button and select that PDF with ⌘Tab. Close one PDF and keep reading the other. If Preview is enabled in Swift Quit, close the last PDF and check that Preview quits.
+Open two PDFs in separate Preview windows. Snap one left, maximize it, then restore its previous size. Cycle between the two PDFs with Command + grave accent. Close one PDF and keep reading the other. If Preview is enabled in Swift Quit, close the last PDF and check that Preview quits.
 
 From Finder, press ⌘J and type into the ChatGPT prompt. Dismiss it, open Raycast with ⌥Space, copy a fresh word, and look for it with ⌥V. Capture a region with ⌥⇧S and check the destination folder.
 
 ## Field notes
 
-**2026-11-30 · Configuration check.** Dock auto-hide is enabled and tiled margins are off. ChatGPT’s Mini binding is saved as ⌘J. Raycast shows ⌥Space for the launcher and ⌥V for Clipboard History. Raycast Window Management is enabled with all four Control + Arrow bindings above. The four conflicting macOS shortcuts are disabled. Physical-key testing is still pending. Swift Quit 1.5 is installed. Its Accessibility permission and Preview-only setup are pending. AltTab is still a recommendation.
+**2026-11-30 · Configuration check.** Dock auto-hide is enabled and tiled margins are off. ChatGPT’s Mini binding is saved as ⌘J. Raycast shows ⌥Space for the launcher and ⌥V for Clipboard History. Raycast Window Management is enabled with all four Control + Arrow bindings above. The four conflicting macOS shortcuts are disabled. Physical-key testing is still pending. Swift Quit 1.5 is installed. Its Accessibility permission and Preview-only setup are pending.
 
 **GMMK external keyboard.** A login agent runs a device-specific navigation remap when the matching board connects. It corrects the Home, Page Up, Page Down, End, and Delete keys to match their keycaps. The board also has a macOS modifier override swapping left and right Alt/Option with their respective Windows/Command keys. Control stays Control, so the same snap shortcuts apply on both keyboards.
 
