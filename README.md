@@ -13,8 +13,8 @@ A keyboard-first Mac setup for people who like Windows-style snapping, window sw
 | Open clipboard history | ⌥ V | Raycast |
 | Capture a region and save it to `~/Pictures/Screenshots` | ⌥ ⇧ S | Shottr |
 | Switch to a specific window, including a minimized one | ⌘ Tab | AltTab |
-| Snap left / right | ⌃ ⌥ ← / → | Raycast |
-| Maximize / restore the previous size | ⌃ ⌥ ↑ / ↓ | Raycast |
+| Snap left / right | ⌃ ← / → | Raycast |
+| Maximize / restore the previous size | ⌃ ↑ / ↓ | Raycast |
 | Enter or leave full screen on its own desktop | ⌃ ⌘ F | macOS, in supported apps |
 | Toggle Dock auto-hide | ⌥ ⌘ D | macOS |
 | Close a tab or window / quit the whole app | ⌘ W / ⌘ Q | Active app |
@@ -31,11 +31,11 @@ Keep Command + Arrow available for writing. Adding Shift to any movement below s
 | Start / end of line (Windows Home / End) | ⌘ ← / → |
 | Start / end of document (Windows Ctrl + Home / End) | ⌘ ↑ / ↓ |
 
-Option + Delete removes the preceding word. Fn + Delete deletes forward. The modifier convention in this setup is Command for app commands, Option for tools and word movement, and Control + Option for arranging windows. In Terminal, Control + C interrupts a running command and Command + C copies selected text. [Apple keyboard reference](https://support.apple.com/en-us/102650)
+Option + Delete removes the preceding word. Fn + Delete deletes forward. The modifier convention in this setup is Command for app commands, Option for tools and word movement, and Control + Arrow for arranging windows. In Terminal, Control + C interrupts a running command and Command + C copies selected text. [Apple keyboard reference](https://support.apple.com/en-us/102650)
 
-### Why use three keys for snapping?
+### Why use Control for snapping?
 
-Command + arrows move through a document, Option + arrows move through text, Control + arrows navigate Spaces and Mission Control, and Fn + arrows provide Home, End, Page Up, and Page Down. Control + Option + arrows preserves those bindings. For two-key snapping, use Control + arrows in Raycast after freeing the conflicting bindings under System Settings → Keyboard → Keyboard Shortcuts → Mission Control. F3 remains available for the overview if enabled.
+Control + Arrow gives each window action a two-key shortcut. Disable the four conflicting Mission Control shortcuts (Mission Control, Application windows, Move left a space, Move right a space). Command + Arrow remains available for document navigation and Option + Arrow for moving through text. To keep the native Control + Arrow bindings, use Control + Option + Arrow for snapping instead.
 
 ## Set up a Mac
 
@@ -53,6 +53,10 @@ Open two PDFs in separate Preview windows. Snap one left, maximize it, then rest
 From Finder, press ⌘J and type into the ChatGPT prompt. Dismiss it, open Raycast with ⌥Space, copy a fresh word, and look for it with ⌥V. Capture a region with ⌥⇧S and check the destination folder.
 
 ## Field notes
+
+**2026-11-30 · Configuration check.** Dock auto-hide is enabled and tiled margins are off. ChatGPT’s Mini binding is saved as ⌘J. Raycast shows ⌥Space for the launcher and ⌥V for Clipboard History. Raycast Window Management is enabled with all four Control + Arrow bindings above. The four conflicting macOS shortcuts are disabled. Physical-key testing is still pending. Swift Quit 1.5 is installed. Its Accessibility permission and Preview-only setup are pending. AltTab is still a recommendation.
+
+**GMMK external keyboard.** A login agent runs a device-specific navigation remap when the matching board connects. It corrects the Home, Page Up, Page Down, End, and Delete keys to match their keycaps. The remap targets those five keys and leaves Control + Arrow available for snapping.
 
 **2026-11-29 · macOS 26.5.1.** The initial inspection confirmed Shottr’s area-capture binding, auto-save setting, and screenshot folder. Dock auto-hide was off and tiling margins were already off. Raycast’s clipboard binding and the rest of the proposed setup still needed hands-on verification.
 
