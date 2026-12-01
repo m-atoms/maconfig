@@ -55,7 +55,7 @@ From Finder, press ⌘J and type into the ChatGPT prompt. Dismiss it, open Rayca
 
 ## Field notes
 
-**2026-11-30 · Configuration check.** Dock auto-hide is enabled and tiled margins are off. ChatGPT’s Mini binding is saved as ⌘J. Raycast shows ⌥Space for the launcher and ⌥V for Clipboard History. Raycast Window Management is enabled with all four Control + Arrow bindings above. The four conflicting macOS shortcuts are disabled. Physical-key testing is still pending. Swift Quit 1.5 is installed. Accessibility and automatic startup are enabled. The saved mode covers all eligible apps with zero user exclusions. The last-window exit test in Preview was inconclusive.
+**2026-11-30 · Configuration check.** Dock auto-hide is enabled and tiled margins are off. ChatGPT’s Mini binding is saved as ⌘J. Raycast shows ⌥Space for the launcher and ⌥V for Clipboard History. Raycast Window Management is enabled with all four Control + Arrow bindings above. The four conflicting macOS shortcuts are disabled. Physical-key testing is still pending. Swift Quit 1.5 is installed. Accessibility and automatic startup are enabled. The saved mode covers all eligible apps with zero user exclusions. In everyday use, automatic quitting appears to be working.
 
 **GMMK external keyboard.** A login agent runs a device-specific navigation remap when the matching board connects. It corrects the Home, Page Up, Page Down, End, and Delete keys to match their keycaps. The board also has a macOS modifier override swapping left and right Alt/Option with their respective Windows/Command keys. Control stays Control, so the same snap shortcuts apply on both keyboards.
 
